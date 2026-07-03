@@ -1,0 +1,5 @@
+node_modules
+build
+.env
+moralis.keys.txt
+server/data/whitelist.txt
